@@ -2,5 +2,13 @@
   "devDependencies": {
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
+  },
+
+  
+  "scripts": {
+    "sync": "bash scripts/sync.sh"
   }
+
 }
+
+
